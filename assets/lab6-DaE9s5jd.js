@@ -1,1 +1,0 @@
-import{e,j as t,R as o}from"./ThemeTogglePill-CreCf2fy.js";import{L as r}from"./Lab6App-myybqWKl.js";import"./CompetencyPillarBars-CDbhCIG9.js";e.createRoot(document.getElementById("root")).render(t.jsx(o.StrictMode,{children:t.jsx(r,{})}));
